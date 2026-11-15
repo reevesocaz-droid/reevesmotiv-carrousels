@@ -1,0 +1,22 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {"photo": "photos/vallee-montagnes-foret.jpg", "pos": "haut", "kicker": "Une histoire",
+   "text": "Un bûcheron est engagé pour abattre des arbres.", "size": 88},
+  {"c1": "#16241a", "c2": "#050a06", "glow": [0.2, 0.15, "#7fc88f"], "kicker": "Le premier jour",
+   "text": "Il en coupe dix-huit. Son patron le félicite.", "size": 88},
+  {"c1": "#1a2b1f", "c2": "#060b07", "glow": [0.8, 0.85, "#e8b04a"], "kicker": "La suite",
+   "text": "Le lendemain, quinze. Puis dix. Il travaille pourtant de plus en plus dur.", "size": 80},
+  {"c1": "#16241a", "c2": "#050a06", "glow": [0.5, 0.1, "#7fc88f"], "kicker": "L'épuisement",
+   "text": "Il s'excuse : « Je ne comprends pas. Je ne m'arrête jamais. »", "size": 84},
+  {"c1": "#1a2b1f", "c2": "#060b07", "glow": [0.25, 0.8, "#e8b04a"], "kicker": "La question",
+   "text": "« Quand as-tu aiguisé ta hache pour la dernière fois ? »", "size": 86},
+  {"photo": "photos/meditation-coucher-soleil.jpg", "pos": "bas", "kicker": "La leçon",
+   "text": "Te reposer, ce n'est pas perdre du temps. C'est aiguiser ta hache.", "size": 82},
+  {"photo": "photos/montagne-reflet-lac.jpg", "pos": "haut", "kicker": "Retiens ça",
+   "text": "Ta hache, c'est toi. Prends-en soin.", "size": 90,
+   "cta": "Abonne-toi pour d'autres leçons de vie"}
+ ]
+}

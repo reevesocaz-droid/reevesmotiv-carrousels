@@ -68,5 +68,11 @@ Limite Metricool (20/mois) découverte le 1er nov. : seuls 4 reels restent progr
 - 2026-11-13 reel 19:15 — 5 phrases à te répéter quand ça va mal (réutilisé, dossier 2026-11-06-reel, couverture : aigle-regard-face.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 - 2026-11-15 reel 19:15 — La grenouille sourde (dossier 2026-11-15-reel, couverture : cycliste-route-falaise.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 
+## Semaine du 16 au 22 novembre 2026 (4 reels à 19:15, sans carrousels ni stories — limite Metricool 20/mois)
+- 2026-11-16 reel 19:15 — L'éléphant et la corde (dossier 2026-11-16-reel, couverture : homme-silhouette-montagne.jpg)
+- 2026-11-18 reel 19:15 — Le loup et le chien (dossier 2026-11-18-reel, couverture : loup-regard-sombre.jpg)
+- 2026-11-20 reel 19:15 — Le bûcheron et la hache (dossier 2026-11-20-reel, couverture : vallee-montagnes-foret.jpg)
+- 2026-11-22 reel 19:15 — L'enfant et les étoiles de mer (dossier 2026-11-22-reel, couverture : plage-bras-ouverts-reflet.jpg)
+
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
 - Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)

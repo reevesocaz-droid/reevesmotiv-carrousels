@@ -1,0 +1,22 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {"photo": "photos/homme-silhouette-montagne.jpg", "pos": "bas", "kicker": "Une histoire",
+   "text": "Un éléphant immense, retenu par une simple corde.", "size": 86},
+  {"c1": "#2a1f16", "c2": "#0a0705", "glow": [0.2, 0.15, "#c88a4a"], "kicker": "Le passant",
+   "text": "Un homme s'étonne : il pourrait l'arracher sans effort. Pourquoi reste-t-il ?", "size": 80},
+  {"c1": "#30231a", "c2": "#0b0806", "glow": [0.8, 0.85, "#e8b04a"], "kicker": "Le dresseur",
+   "text": "Petit, on l'a attaché avec cette même corde. Il a tiré, encore et encore.", "size": 80},
+  {"c1": "#2a1f16", "c2": "#0a0705", "glow": [0.5, 0.1, "#c88a4a"], "kicker": "Le renoncement",
+   "text": "Un jour, il a cessé d'essayer. Il a cru que c'était impossible.", "size": 84},
+  {"c1": "#30231a", "c2": "#0b0806", "glow": [0.25, 0.8, "#e8b04a"], "kicker": "Aujourd'hui",
+   "text": "Il a grandi. Mais dans sa tête, la corde est toujours plus forte que lui.", "size": 80},
+  {"photo": "photos/homme-ciel-etoile.jpg", "pos": "haut", "kicker": "Et toi ?",
+   "text": "Combien de tes limites datent d'une époque où tu étais plus petit ?", "size": 80},
+  {"photo": "photos/rivlain-portrait-costume.jpg", "focus": [0.5, 0.15], "pos": "bas", "dim": 0.5, "shade": 1.0, "shade_start": 0.1,
+   "kicker": "Retiens ça", "text": "Ce qui t'a arrêté hier n'a plus de pouvoir sur toi aujourd'hui.", "size": 80,
+   "cta": "Abonne-toi pour d'autres leçons de vie"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {"photo": "photos/plage-bras-ouverts-reflet.jpg", "pos": "bas", "kicker": "Une histoire",
+   "text": "Après une tempête, des milliers d'étoiles de mer échouées sur la plage.", "size": 80},
+  {"c1": "#2a1824", "c2": "#0a0509", "glow": [0.2, 0.15, "#d88fb8"], "kicker": "L'enfant",
+   "text": "Un enfant les ramasse une à une et les rejette à la mer.", "size": 84},
+  {"c1": "#311c2a", "c2": "#0b060a", "glow": [0.8, 0.85, "#e8b04a"], "kicker": "Le passant",
+   "text": "Un homme se moque : « Il y en a des milliers. Ça ne change rien. »", "size": 80},
+  {"photo": "photos/sous-l-eau-lumiere.jpg", "pos": "bas", "kicker": "La réponse",
+   "text": "L'enfant en relance une et sourit : « Pour celle-là, ça change tout. »", "size": 80},
+  {"c1": "#2a1824", "c2": "#0a0509", "glow": [0.5, 0.1, "#d88fb8"], "kicker": "La leçon",
+   "text": "Tu ne peux pas tout changer. Mais tu peux changer quelque chose.", "size": 84},
+  {"c1": "#311c2a", "c2": "#0b060a", "glow": [0.25, 0.8, "#e8b04a"], "kicker": "Pour toi aussi",
+   "text": "Un message, un coup de main, un sourire : tout ça compte.", "size": 86},
+  {"photo": "photos/rivlain-portrait-costume.jpg", "focus": [0.5, 0.15], "pos": "bas", "dim": 0.5, "shade": 1.0, "shade_start": 0.1,
+   "kicker": "Retiens ça", "text": "Ne mesure jamais ton impact à la taille du problème.", "size": 80,
+   "cta": "Abonne-toi pour d'autres leçons de vie"}
+ ]
+}
