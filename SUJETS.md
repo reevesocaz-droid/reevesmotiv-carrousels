@@ -75,10 +75,10 @@ Limite Metricool (20/mois) découverte le 1er nov. : seuls 4 reels restent progr
 - 2026-11-22 reel 19:15 — L'enfant et les étoiles de mer (dossier 2026-11-22-reel, couverture : plage-bras-ouverts-reflet.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 
 ## Semaine du 23 au 29 novembre 2026 (4 reels à 19:15, sans carrousels ni stories — limite Metricool 20/mois, novembre complet à 20/20)
-- 2026-11-23 reel 19:15 — L'aigle et le corbeau (dossier 2026-11-23-reel, couverture : aigle-vol-ciel-bleu.jpg)
-- 2026-11-25 reel 19:15 — Le seau de crabes (dossier 2026-11-25-reel, couverture : cycliste-route-falaise.jpg)
-- 2026-11-27 reel 19:15 — Le sac de pommes de terre (rancune) (dossier 2026-11-27-reel, couverture : meditation-coucher-soleil.jpg)
-- 2026-11-29 reel 19:15 — La jarre fêlée (dossier 2026-11-29-reel, couverture : plante-pot-lumiere.jpg)
+- 2026-11-23 reel 19:15 — L'aigle et le corbeau (dossier 2026-11-23-reel, couverture : aigle-vol-ciel-bleu.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
+- 2026-11-25 reel 19:15 — Le seau de crabes (dossier 2026-11-25-reel, couverture : cycliste-route-falaise.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
+- 2026-11-27 reel 19:15 — Le sac de pommes de terre (rancune) (dossier 2026-11-27-reel, couverture : meditation-coucher-soleil.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
+- 2026-11-29 reel 19:15 — La jarre fêlée (dossier 2026-11-29-reel, couverture : plante-pot-lumiere.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
 - Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)
