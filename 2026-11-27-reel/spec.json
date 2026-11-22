@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/meditation-coucher-soleil.jpg",
+   "pos": "bas",
+   "kicker": "Une leçon",
+   "text": "Un professeur demande à ses élèves d'apporter un sac et des pommes de terre.",
+   "size": 78
+  },
+  {
+   "c1": "#22201a",
+   "c2": "#080705",
+   "glow": [
+    0.2,
+    0.15,
+    "#c8b080"
+   ],
+   "kicker": "La règle",
+   "text": "Une pomme de terre pour chaque personne à qui ils refusent de pardonner.",
+   "size": 80
+  },
+  {
+   "c1": "#26231c",
+   "c2": "#090806",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Pendant une semaine",
+   "text": "Ils doivent porter le sac partout. En classe, au lit, en voiture.",
+   "size": 80
+  },
+  {
+   "c1": "#22201a",
+   "c2": "#080705",
+   "glow": [
+    0.5,
+    0.1,
+    "#c8b080"
+   ],
+   "kicker": "Au fil des jours",
+   "text": "Le sac devient lourd. Les pommes de terre pourrissent. L'odeur s'installe.",
+   "size": 80
+  },
+  {
+   "photo": "photos/plage-bras-ouverts-reflet.jpg",
+   "pos": "bas",
+   "kicker": "La leçon",
+   "text": "La rancune pèse sur celui qui la porte, pas sur celui qu'on accuse.",
+   "size": 80
+  },
+  {
+   "c1": "#26231c",
+   "c2": "#090806",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "Pardonner",
+   "text": "Ce n'est pas excuser. C'est poser le sac.",
+   "size": 90
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Allège-toi. Tu as mieux à porter.",
+   "size": 84,
+   "cta": "Abonne-toi pour d'autres leçons de vie"
+  }
+ ]
+}

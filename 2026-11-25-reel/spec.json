@@ -1,0 +1,88 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/cycliste-route-falaise.jpg",
+   "pos": "haut",
+   "kicker": "Le seau de crabes",
+   "text": "Un seau de crabes n'a pas besoin de couvercle.",
+   "size": 84
+  },
+  {
+   "c1": "#2a1a14",
+   "c2": "#0a0604",
+   "glow": [
+    0.2,
+    0.15,
+    "#e08a5a"
+   ],
+   "kicker": "Pourquoi ?",
+   "text": "Dès qu'un crabe tente de sortir, les autres l'agrippent.",
+   "size": 84
+  },
+  {
+   "c1": "#2e1d16",
+   "c2": "#0b0705",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Et ils le ramènent",
+   "text": "Au fond du seau. Avec eux.",
+   "size": 92
+  },
+  {
+   "c1": "#2a1a14",
+   "c2": "#0a0604",
+   "glow": [
+    0.5,
+    0.1,
+    "#e08a5a"
+   ],
+   "kicker": "Chez les humains",
+   "text": "« Pour qui tu te prends ? » « Ça ne marchera jamais. » « Reste à ta place. »",
+   "size": 78
+  },
+  {
+   "photo": "photos/loup-blanc-souche.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "pos": "haut",
+   "kicker": "La leçon",
+   "text": "Quand tu grandis, certains se sentent petits. Ce n'est pas ton problème.",
+   "size": 78
+  },
+  {
+   "c1": "#2e1d16",
+   "c2": "#0b0705",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "Ton choix",
+   "text": "Entoure-toi de gens qui te tendent la main, pas qui te tirent vers le bas.",
+   "size": 80
+  },
+  {
+   "photo": "photos/rivlain-dans-la-foule.jpg",
+   "focus": [
+    0.54,
+    0.5
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Sors du seau, même si on te retient.",
+   "size": 84,
+   "cta": "Abonne-toi pour d'autres leçons de vie"
+  }
+ ]
+}
