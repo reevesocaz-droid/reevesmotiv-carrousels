@@ -94,3 +94,6 @@ Créneau restant de la semaine : dimanche 13 déc. 19:15.
 
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
 - Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)
+
+## Citations déjà écrites (série « Se relever », ne pas réutiliser)
+- 2026-11-29 : Tu n'as pas raté ta vie. Tu as raté une étape. / Ton échec est un événement, pas ton identité. / Quelqu'un qui part ne repart pas avec ta valeur. / Ceux qui te jugent ne vivent pas tes nuits blanches. / Tu recommences à zéro ? Non. Tu recommences avec de l'expérience. / Arrête de relire le chapitre où on t'a fait du mal. / Tu n'as pas besoin d'applaudissements pour avoir le droit de continuer. / Pleurer un soir n'efface pas le courage de toutes tes journées. / Un licenciement ferme une porte. Il ne ferme pas ton talent. / Tu n'es pas en retard. Tu avances sur ton chemin, pas sur le leur.
