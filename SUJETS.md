@@ -86,5 +86,11 @@ Novembre déjà à 20/20 : pas de reel le lundi 30 nov.
 - 2026-12-04 reel 19:15 — Le chien et la salle aux mille miroirs (dossier 2026-12-04-reel, couverture : loup-regard-sombre.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 - 2026-12-06 reel 19:15 — Le faucon qui ne quittait pas sa branche (dossier 2026-12-06-reel, couverture : aigle-perche.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 
+## Semaine du 7 au 13 décembre 2026 (série « se relever », demandée par Rivlain le 29 nov. — carrousels publiés en reels ; version carrousel dans <dossier>/carrousel/)
+- 2026-12-07 reel 19:15 — 5 choses à te rappeler après un échec pro (dossier 2026-12-07-reel, couverture : homme-silhouette-montagne.jpg)
+- 2026-12-09 reel 19:15 — Ce que j'aurais voulu entendre après une rupture (dossier 2026-12-09-reel, couverture : sous-l-eau-lumiere.jpg)
+- 2026-12-11 reel 19:15 — 5 vérités sur le regard des autres (dossier 2026-12-11-reel, couverture : rivlain-dans-la-foule.jpg)
+Créneau restant de la semaine : dimanche 13 déc. 19:15.
+
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
 - Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)

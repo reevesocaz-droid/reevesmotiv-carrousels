@@ -1,0 +1,78 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": false,
+ "slides": [
+  {
+   "photo": "photos/sous-l-eau-lumiere.jpg",
+   "pos": "bas",
+   "kicker": "Après une rupture",
+   "text": "J'ai longtemps cru qu'être quitté voulait dire ne pas valoir assez.",
+   "sub": "Lis ça le soir où ça fait mal.",
+   "size": 78
+  },
+  {
+   "c1": "#141c2e",
+   "c2": "#04060b",
+   "glow": [
+    0.2,
+    0.15,
+    "#7f9bd6"
+   ],
+   "kicker": "1. Les messages",
+   "text": "Relire vos messages à 2 h du matin ne t'apportera pas de nouvelle réponse.",
+   "size": 76
+  },
+  {
+   "c1": "#171f33",
+   "c2": "#05070c",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Le manque",
+   "text": "Ce manque, c'est parfois l'habitude qui parle. Pas forcément l'amour.",
+   "size": 80
+  },
+  {
+   "photo": "photos/meditation-coucher-soleil.jpg",
+   "pos": "bas",
+   "kicker": "3. Tes émotions",
+   "text": "Tu as le droit d'être triste et soulagé en même temps.",
+   "size": 82
+  },
+  {
+   "c1": "#141c2e",
+   "c2": "#04060b",
+   "glow": [
+    0.5,
+    0.1,
+    "#7f9bd6"
+   ],
+   "kicker": "4. Ta valeur",
+   "text": "Quelqu'un qui part ne repart pas avec ta valeur.",
+   "size": 86
+  },
+  {
+   "c1": "#171f33",
+   "c2": "#05070c",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. La victoire",
+   "text": "Le jour où tu ne regardes plus son profil, tu as déjà gagné.",
+   "size": 80
+  },
+  {
+   "photo": "photos/plage-bras-ouverts-reflet.jpg",
+   "pos": "bas",
+   "kicker": "Retiens ça",
+   "text": "Enregistre ce post pour le soir où tu auras envie de lui écrire.",
+   "size": 78,
+   "cta": "Abonne-toi pour te relever avec nous"
+  }
+ ]
+}

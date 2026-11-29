@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": false,
+ "slides": [
+  {
+   "photo": "photos/rivlain-dans-la-foule.jpg",
+   "focus": [
+    0.54,
+    0.5
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Le regard des autres",
+   "text": "Si tu as peur de ce que les gens vont penser, lis ça jusqu'au bout.",
+   "size": 78
+  },
+  {
+   "c1": "#1f1a2c",
+   "c2": "#07050b",
+   "glow": [
+    0.2,
+    0.15,
+    "#a48fd6"
+   ],
+   "kicker": "Vérité n° 1",
+   "text": "Les gens pensent à toi beaucoup moins que tu ne le crois.",
+   "size": 82
+  },
+  {
+   "c1": "#231d31",
+   "c2": "#08060c",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Vérité n° 2",
+   "text": "Ils sont trop occupés à se demander ce que toi, tu penses d'eux.",
+   "size": 78
+  },
+  {
+   "kicker": "Vérité n° 3",
+   "text": "Ceux qui se moquent de tes débuts n'ont souvent jamais osé commencer.",
+   "size": 76,
+   "photo": "photos/cycliste-route-falaise.jpg",
+   "pos": "haut"
+  },
+  {
+   "c1": "#1f1a2c",
+   "c2": "#07050b",
+   "glow": [
+    0.5,
+    0.1,
+    "#a48fd6"
+   ],
+   "kicker": "Vérité n° 4",
+   "text": "Dans un an, ils auront oublié leur remarque. Toi, ton regret sera encore là.",
+   "size": 74
+  },
+  {
+   "c1": "#231d31",
+   "c2": "#08060c",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "Vérité n° 5",
+   "text": "Tu ne plairas jamais à tout le monde. Alors arrête de te trahir.",
+   "size": 78
+  },
+  {
+   "kicker": "Retiens ça",
+   "text": "Fais-le avec la peur. Mais fais-le.",
+   "size": 90,
+   "cta": "Envoie-le à quelqu'un qui n'ose pas",
+   "photo": "photos/poing-leve-coucher-soleil.jpg",
+   "pos": "haut"
+  }
+ ]
+}

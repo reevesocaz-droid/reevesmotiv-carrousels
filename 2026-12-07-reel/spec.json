@@ -1,0 +1,85 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/homme-silhouette-montagne.jpg",
+   "pos": "bas",
+   "kicker": "Après un échec pro",
+   "text": "J'ai longtemps cru qu'un échec disait qui j'étais. Je me trompais.",
+   "sub": "Voici ce que j'aurais voulu entendre.",
+   "size": 78
+  },
+  {
+   "c1": "#2a1a12",
+   "c2": "#090504",
+   "glow": [
+    0.2,
+    0.15,
+    "#d98a4e"
+   ],
+   "kicker": "1. Tes compétences",
+   "text": "Perdre un poste, ce n'est pas perdre tes compétences. Elles repartent avec toi.",
+   "size": 76
+  },
+  {
+   "c1": "#2e1d14",
+   "c2": "#0a0605",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Les autres",
+   "text": "« Qu'est-ce que je vais leur dire ? » Rien. Tu ne leur dois aucun rapport.",
+   "size": 76
+  },
+  {
+   "photo": "photos/pont-suspendu-course.jpg",
+   "pos": "bas",
+   "kicker": "3. La leçon",
+   "text": "Un projet raté t'apprend plus qu'un diplôme. Note ce qu'il t'a appris.",
+   "size": 78
+  },
+  {
+   "c1": "#2a1a12",
+   "c2": "#090504",
+   "glow": [
+    0.5,
+    0.1,
+    "#d98a4e"
+   ],
+   "kicker": "4. Les décisions",
+   "text": "Ne décide rien d'important la première semaine. Dors. Marche. Respire.",
+   "size": 80
+  },
+  {
+   "c1": "#2e1d14",
+   "c2": "#0a0605",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. La comparaison",
+   "text": "Compare-toi à toi d'il y a un an. Pas au LinkedIn des autres.",
+   "size": 80
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Ton échec est un événement. Pas ton identité.",
+   "size": 84,
+   "cta": "Abonne-toi pour te relever avec nous"
+  }
+ ]
+}
