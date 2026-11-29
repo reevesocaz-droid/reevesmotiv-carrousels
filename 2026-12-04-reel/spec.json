@@ -1,0 +1,81 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/loup-regard-sombre.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "pos": "bas",
+   "kicker": "Une histoire",
+   "text": "Un chien entre dans une salle couverte de mille miroirs.",
+   "size": 78
+  },
+  {
+   "c1": "#14202e",
+   "c2": "#04070b",
+   "glow": [
+    0.2,
+    0.15,
+    "#7fa6d6"
+   ],
+   "kicker": "Le premier chien",
+   "text": "Il grogne. Mille chiens lui grognent dessus. Il ressort, convaincu que le monde est hostile.",
+   "size": 74
+  },
+  {
+   "c1": "#172536",
+   "c2": "#05080c",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Le second chien",
+   "text": "Il remue la queue. Mille chiens lui remuent la queue.",
+   "size": 82
+  },
+  {
+   "c1": "#14202e",
+   "c2": "#04070b",
+   "glow": [
+    0.5,
+    0.1,
+    "#7fa6d6"
+   ],
+   "kicker": "Il ressort",
+   "text": "Convaincu que le monde est rempli d'amis.",
+   "size": 88
+  },
+  {
+   "photo": "photos/montagne-reflet-lac.jpg",
+   "pos": "haut",
+   "kicker": "La leçon",
+   "text": "Le monde est souvent un miroir. Il te renvoie ce que tu lui montres.",
+   "size": 78
+  },
+  {
+   "c1": "#172536",
+   "c2": "#05080c",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "Vérité qui fait mal",
+   "text": "Si tout le monde te semble méchant, regarde d'abord ce que tu envoies.",
+   "size": 76
+  },
+  {
+   "photo": "photos/plage-bras-ouverts-reflet.jpg",
+   "pos": "bas",
+   "kicker": "Retiens ça",
+   "text": "Change ton regard, et ce que tu vois changera aussi.",
+   "size": 82,
+   "cta": "Abonne-toi pour d'autres leçons de vie"
+  }
+ ]
+}

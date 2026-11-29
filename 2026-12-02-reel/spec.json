@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/van-route-canyon.jpg",
+   "pos": "bas",
+   "kicker": "Une histoire",
+   "text": "Un bébé chameau pose trois questions à sa mère.",
+   "size": 80
+  },
+  {
+   "c1": "#3a2412",
+   "c2": "#0d0703",
+   "glow": [
+    0.2,
+    0.15,
+    "#e8a35a"
+   ],
+   "kicker": "Première question",
+   "text": "« Pourquoi avons-nous des bosses ? » « Pour garder l'eau dans le désert. »",
+   "size": 76
+  },
+  {
+   "c1": "#33200f",
+   "c2": "#0b0603",
+   "glow": [
+    0.8,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "Deuxième question",
+   "text": "« Et nos longs cils ? » « Pour protéger nos yeux du sable. »",
+   "size": 80
+  },
+  {
+   "c1": "#3a2412",
+   "c2": "#0d0703",
+   "glow": [
+    0.5,
+    0.1,
+    "#e8a35a"
+   ],
+   "kicker": "Troisième question",
+   "text": "« Alors pourquoi vivons-nous dans un zoo ? »",
+   "size": 88
+  },
+  {
+   "photo": "photos/homme-silhouette-montagne.jpg",
+   "pos": "bas",
+   "kicker": "La leçon",
+   "text": "Tes forces ne servent à rien si tu restes au mauvais endroit.",
+   "size": 80
+  },
+  {
+   "c1": "#33200f",
+   "c2": "#0b0603",
+   "glow": [
+    0.25,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Vérité qui fait mal",
+   "text": "Ce n'est pas toi qui manques de talent. C'est ta cage qui est trop petite.",
+   "size": 76
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Va là où ce que tu es devient utile.",
+   "size": 82,
+   "cta": "Abonne-toi pour d'autres leçons de vie"
+  }
+ ]
+}

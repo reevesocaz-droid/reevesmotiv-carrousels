@@ -80,5 +80,11 @@ Limite Metricool (20/mois) découverte le 1er nov. : seuls 4 reels restent progr
 - 2026-11-27 reel 19:15 — Le sac de pommes de terre (rancune) (dossier 2026-11-27-reel, couverture : meditation-coucher-soleil.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 - 2026-11-29 reel 19:15 — La jarre fêlée (dossier 2026-11-29-reel, couverture : plante-pot-lumiere.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
 
+## Semaine du 30 novembre au 6 décembre 2026 (reels à 19:15, sans carrousels ni stories — limite Metricool 20/mois)
+Novembre déjà à 20/20 : pas de reel le lundi 30 nov.
+- 2026-12-02 reel 19:15 — Le bébé chameau et le zoo (dossier 2026-12-02-reel, couverture : van-route-canyon.jpg)
+- 2026-12-04 reel 19:15 — Le chien et la salle aux mille miroirs (dossier 2026-12-04-reel, couverture : loup-regard-sombre.jpg)
+- 2026-12-06 reel 19:15 — Le faucon qui ne quittait pas sa branche (dossier 2026-12-06-reel, couverture : aigle-perche.jpg)
+
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
 - Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)
