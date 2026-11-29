@@ -87,6 +87,27 @@ Fabrication d'un reel :
    Si l'ajout de musique est refusé (compte non professionnel ou non relié à une page Facebook) : programmer le reel
    **sans** `audioConfiguration`, et le signaler dans le message final.
 
+## Série « Se relever » et couvertures illustrées (demande de Rivlain, 29 nov. 2026)
+Public visé : 20-40 ans qui ont perdu confiance après une rupture, un échec (pro, études…) ou à cause du regard des autres, et veulent se relever.
+- Chaque semaine, **2 des 4 reels** sont de cette série (rupture, échec pro, regard des autres, solitude, recommencer, comparaison…),
+  les 2 autres restent des paraboles/fables (le format qui marche le mieux). Pas deux fois le même angle d'affilée.
+- Format : liste de 5 points façon carrousel (« 1. … » en kicker), 7 slides, accroche forte en slide 1 (« je » autorisé pour une
+  réflexion générale, jamais un fait précis de la vie de Rivlain), puis tutoiement, mots simples, situations concrètes.
+  Dernière slide = phrase à retenir + appel à **enregistrer** ou **envoyer à quelqu'un** (`cta`), pas seulement s'abonner.
+- Interdits en plus : clichés (« crois en toi », « tout arrive pour une raison »), citations de personnes célèbres.
+- Légende de la série : courte, question au lecteur, **5 hashtags** ciblés (ex. #rupture #echec #regarddesautres #confianceensoi #resilience).
+- Garder aussi une version carrousel : `spec_carrousel.json` (même contenu, `"reel": false`) rendu dans `<dossier>/carrousel/`.
+
+### Couverture illustrée (2 reels par semaine, ceux de la série)
+1. Générer l'illustration avec vidIQ `vidiq_image_generate` (aspectRatio 9:16, **sans** `model`), une seule image par reel,
+   prompt en anglais : peinture numérique cinématographique, scène concrète du thème, émotion + une touche d'espoir,
+   **sujet dans la moitié haute, moitié basse sombre et simple**, « No text, no letters, no words anywhere ».
+   Coût : 12 crédits vidIQ par image (Higgsfield exige une offre payante). Vérifier `vidiq_balance` avant ; ne pas descendre sous 20 crédits.
+   Si crédits insuffisants ou échec : garder la couverture photo, et le signaler.
+2. Télécharger l'image dans `photos/illus-<theme>.jpg` (curl sur l'imageUrl) et l'ajouter à `photos/INDEX.md`.
+3. Après make_carousel : `python3 outils/make_cover.py <dossier> photos/illus-<theme>.jpg "<ACCROCHE>" "<sous-titre>" <y_debut>`
+   (accroche ≤ 12 mots, y_debut ≈ 0.62–0.66, juste sous le sujet), regarder slide_01.png (visage et objet clé visibles), puis make_reel.
+
 ## Story pour chaque publication (demande de Rivlain)
 Chaque carrousel et chaque reel est annoncé par une story, **15 minutes après** la publication (12:30 et 19:30).
 1. `python3 outils/make_story.py <dossier>` (ajouter ` reel` pour un reel) → `<dossier>/story.jpg` (1080×1920 :

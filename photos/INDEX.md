@@ -41,4 +41,9 @@ là où la photo est la plus vide ; `dim` (0.72 par défaut) assombrit la photo 
 | rivlain-dans-la-foule.jpg | **Rivlain** (N&B, manteau) qui se démarque au milieu d'une foule | confiance en soi, se démarquer, être soi-même, ne pas suivre la foule | bas, **focus [0.54, 0.5] obligatoire** (écarte la personne au premier plan à droite), dim 0.5, shade 1.0, shade_start 0.1, size 80 |
 | vallee-montagnes-foret.jpg | Vallée, montagnes et forêt | horizon, vision, grandeur | haut |
 
+| illus-echec-pro-pousse.jpg | **Illustration** 9:16 : homme licencié sur des marches, carton, touche une pousse | échec pro, rebondir, recommencer | couverture make_cover.py, texte à 0.63 |
+| illus-rupture-telephone-nuit.jpg | **Illustration** 9:16 : jeune femme au sol la nuit, téléphone, aube derrière la vitre | rupture, manque, solitude, espoir | couverture make_cover.py, texte à 0.64 |
+
+Les fichiers `illus-*` sont des illustrations générées (vidIQ) pour les couvertures plein écran : une illustration = une seule couverture, ne pas la réutiliser en couverture.
+
 Photos des Higgsfield (bambou, etc.) non incluses.

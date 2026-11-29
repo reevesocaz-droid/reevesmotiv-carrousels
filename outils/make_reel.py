@@ -11,6 +11,9 @@ W, H = 1080, 1920
 
 def frame(slide_path, out_path):
     s = Image.open(slide_path).convert("RGB")
+    if s.size == (W, H):  # couverture déjà en 9:16 (make_cover.py)
+        s.save(out_path, quality=95)
+        return
     # blurred, darkened background filling 9:16
     bg = s.resize((int(s.width * H / s.height), H)).crop((0, 0, W, H))
     bg = bg.resize((W, H)).filter(ImageFilter.GaussianBlur(40))
