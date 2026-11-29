@@ -71,6 +71,7 @@ Chaque élément programmé compte (carrousel, reel ET story). Donc :
 - Si Metricool renvoie une erreur de limite de l'offre gratuite : s'arrêter, ne pas réessayer, le signaler.
 
 ## Reels avec musique (1 par jour)
+**29 nov. 2026 : la musique fonctionne** (Instagram relié à la page Facebook). Pour trouver un morceau : `audioId` = mot-clé (ex. « piano instrumental ») → Metricool renvoie des candidats → reprendre avec l'identifiant numérique. Déjà utilisés (varier) : Summer's Autumn 819173022431906, Glass Piano 473815599863496, Echoes Of Us 692868096200013, Reflections 2455125054821634, Hypnotized (Instrumental) 1852688158814799, Nostalgic Piano Reverie 954265876232572, Walk (LAVLO) 1398708005534148.
 Chaque jour : **12:15 = carrousel**, **19:15 = reel**. Soit 7 carrousels + 7 reels par semaine.
 Les carrousels ne peuvent pas avoir de musique via l'API ; les reels oui.
 

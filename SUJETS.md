@@ -82,14 +82,14 @@ Limite Metricool (20/mois) découverte le 1er nov. : seuls 4 reels restent progr
 
 ## Semaine du 30 novembre au 6 décembre 2026 (reels à 19:15, sans carrousels ni stories — limite Metricool 20/mois)
 Novembre déjà à 20/20 : pas de reel le lundi 30 nov.
-- 2026-12-02 reel 19:15 — Le bébé chameau et le zoo (dossier 2026-12-02-reel, couverture : van-route-canyon.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
-- 2026-12-04 reel 19:15 — Le chien et la salle aux mille miroirs (dossier 2026-12-04-reel, couverture : loup-regard-sombre.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
-- 2026-12-06 reel 19:15 — Le faucon qui ne quittait pas sa branche (dossier 2026-12-06-reel, couverture : aigle-perche.jpg) — sans musique (audio refusé : compte Instagram non relié à une page Facebook)
+- 2026-12-02 reel 19:15 — Le bébé chameau et le zoo (dossier 2026-12-02-reel, couverture : van-route-canyon.jpg) — musique : Summer's Autumn – Brian Withycombe
+- 2026-12-04 reel 19:15 — Le chien et la salle aux mille miroirs (dossier 2026-12-04-reel, couverture : loup-regard-sombre.jpg) — musique : Glass Piano – Ella Joy Meir
+- 2026-12-06 reel 19:15 — Le faucon qui ne quittait pas sa branche (dossier 2026-12-06-reel, couverture : aigle-perche.jpg) — musique : Echoes Of Us (Instrumental) – Giulio Cercato
 
 ## Semaine du 7 au 13 décembre 2026 (série « se relever », demandée par Rivlain le 29 nov. — carrousels publiés en reels ; version carrousel dans <dossier>/carrousel/)
-- 2026-12-07 reel 19:15 — 5 choses à te rappeler après un échec pro (dossier 2026-12-07-reel, couverture illustrée : illus-echec-pro-pousse.jpg)
-- 2026-12-09 reel 19:15 — Ce que j'aurais voulu entendre après une rupture (dossier 2026-12-09-reel, couverture illustrée : illus-rupture-telephone-nuit.jpg)
-- 2026-12-11 reel 19:15 — 5 vérités sur le regard des autres (dossier 2026-12-11-reel, couverture : rivlain-dans-la-foule.jpg)
+- 2026-12-07 reel 19:15 — 5 choses à te rappeler après un échec pro (dossier 2026-12-07-reel, couverture illustrée : illus-echec-pro-pousse.jpg) — musique : Reflections (Instrumental) – Ella Joy Meir
+- 2026-12-09 reel 19:15 — Ce que j'aurais voulu entendre après une rupture (dossier 2026-12-09-reel, couverture illustrée : illus-rupture-telephone-nuit.jpg) — musique : Hypnotized (Instrumental) – Company Money
+- 2026-12-11 reel 19:15 — 5 vérités sur le regard des autres (dossier 2026-12-11-reel, couverture : rivlain-dans-la-foule.jpg) — musique : Nostalgic Piano Reverie – Daria Novo
 Créneau restant de la semaine : dimanche 13 déc. 19:15.
 
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
