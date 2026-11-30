@@ -90,7 +90,14 @@ Novembre déjà à 20/20 : pas de reel le lundi 30 nov.
 - 2026-12-07 reel 19:15 — 5 choses à te rappeler après un échec pro (dossier 2026-12-07-reel, couverture illustrée : illus-echec-pro-pousse.jpg) — musique : Reflections (Instrumental) – Ella Joy Meir
 - 2026-12-09 reel 19:15 — Ce que j'aurais voulu entendre après une rupture (dossier 2026-12-09-reel, couverture illustrée : illus-rupture-telephone-nuit.jpg) — musique : Hypnotized (Instrumental) – Company Money
 - 2026-12-11 reel 19:15 — 5 vérités sur le regard des autres (dossier 2026-12-11-reel, couverture : rivlain-dans-la-foule.jpg) — musique : Nostalgic Piano Reverie – Daria Novo
-Créneau restant de la semaine : dimanche 13 déc. 19:15.
+
+Créneau du dimanche 13 déc. : rempli à la main le 30 nov.
+- 2026-12-13 reel 19:15 — La carotte, l'œuf et le café (visuel Canva « Reel Instagram – La carotte, l'œuf et le café », pas de dossier) — musique : Walk – LAVLO
+
+## Semaine du 14 au 20 décembre 2026 (reels faits à la main le 30 nov., d'après le top 3 de novembre : fables connues + retournement + question)
+- 2026-12-14 reel 19:15 — L'huître et la perle (dossier 2026-12-14-reel, couverture : sous-l-eau-lumiere.jpg) — musique : Summer's Autumn – Brian Withycombe
+- 2026-12-16 reel 19:15 — Le cadeau refusé (insultes) (dossier 2026-12-16-reel, couverture : meditation-coucher-soleil.jpg) — musique : Glass Piano – Ella Joy Meir
+Créneaux restants de la semaine : vendredi 18 et dimanche 20 déc.
 
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
 - Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)

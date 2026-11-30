@@ -1,0 +1,77 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/meditation-coucher-soleil.jpg",
+   "pos": "bas",
+   "kicker": "Une histoire",
+   "text": "Un homme insulte un vieux sage pendant toute une journée.",
+   "size": 80
+  },
+  {
+   "c1": "#2c1d10",
+   "c2": "#0a0603",
+   "glow": [
+    0.2,
+    0.15,
+    "#e0a45c"
+   ],
+   "kicker": "Le sage",
+   "text": "Il ne répond rien. Il reste calme. L'homme devient encore plus furieux.",
+   "size": 76
+  },
+  {
+   "c1": "#30200f",
+   "c2": "#0b0703",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Le soir",
+   "text": "« Pourquoi ne réagis-tu pas ? » Le sage sourit.",
+   "size": 84
+  },
+  {
+   "photo": "photos/montagne-reflet-lac.jpg",
+   "pos": "haut",
+   "kicker": "Sa question",
+   "text": "« Si on t'offre un cadeau et que tu le refuses, à qui est-il ? »",
+   "size": 78
+  },
+  {
+   "c1": "#2c1d10",
+   "c2": "#0a0603",
+   "glow": [
+    0.5,
+    0.1,
+    "#e0a45c"
+   ],
+   "kicker": "La réponse",
+   "text": "« À celui qui l'a offert. » « Alors garde tes insultes. »",
+   "size": 80
+  },
+  {
+   "c1": "#30200f",
+   "c2": "#0b0703",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "La leçon",
+   "text": "Les mots des autres ne t'atteignent que si tu les acceptes.",
+   "size": 80
+  },
+  {
+   "photo": "photos/homme-ciel-etoile.jpg",
+   "pos": "haut",
+   "kicker": "Retiens ça",
+   "text": "Tu n'es pas obligé de prendre tout ce qu'on te tend.",
+   "size": 82,
+   "cta": "Abonne-toi pour d'autres leçons de vie"
+  }
+ ]
+}

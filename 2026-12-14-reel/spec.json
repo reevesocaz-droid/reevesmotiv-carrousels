@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/sous-l-eau-lumiere.jpg",
+   "pos": "bas",
+   "kicker": "Une histoire",
+   "text": "Un jour, un grain de sable entre dans une huître.",
+   "size": 82
+  },
+  {
+   "c1": "#0f2a2e",
+   "c2": "#03090b",
+   "glow": [
+    0.2,
+    0.15,
+    "#6fc3c9"
+   ],
+   "kicker": "La douleur",
+   "text": "Il la blesse. Elle ne peut pas le chasser.",
+   "size": 86
+  },
+  {
+   "c1": "#123034",
+   "c2": "#040a0c",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Ce qu'elle fait",
+   "text": "Alors, couche après couche, elle l'enveloppe de nacre.",
+   "size": 82
+  },
+  {
+   "photo": "photos/requin-baleine.jpg",
+   "pos": "haut",
+   "kicker": "Des années plus tard",
+   "text": "Le grain de sable est devenu une perle.",
+   "size": 86
+  },
+  {
+   "c1": "#0f2a2e",
+   "c2": "#03090b",
+   "glow": [
+    0.5,
+    0.1,
+    "#6fc3c9"
+   ],
+   "kicker": "La leçon",
+   "text": "Ce qui t'a blessé peut devenir ce que tu as de plus précieux.",
+   "size": 78
+  },
+  {
+   "c1": "#123034",
+   "c2": "#040a0c",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "Vérité qui fait mal",
+   "text": "Mais une perle ne se fait pas en un jour. Laisse-toi du temps.",
+   "size": 78
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Ta blessure n'est pas la fin de l'histoire. C'est peut-être le début de ta perle.",
+   "size": 76,
+   "cta": "Envoie-le à quelqu'un qui en a besoin"
+  }
+ ]
+}
