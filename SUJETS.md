@@ -99,8 +99,13 @@ Créneau du dimanche 13 déc. : rempli à la main le 30 nov.
 - 2026-12-16 reel 19:15 — Le cadeau refusé (insultes) (dossier 2026-12-16-reel, couverture : meditation-coucher-soleil.jpg) — musique : Glass Piano – Ella Joy Meir
 Créneaux restants de la semaine : vendredi 18 et dimanche 20 déc.
 
+## Carrousels de décembre 2026 (demandés par Rivlain le 30 nov. : 3 carrousels en décembre, à 12:15, en plus des reels — décembre plein à 20/20 avec les reels de la routine)
+- 2026-12-10 carrousel 12:15 — 6 signes qu'une relation te vide (réutilisé, dossier 2026-11-04-matin)
+- 2026-12-17 carrousel 12:15 — 6 choses que tu comprends avec le temps (réutilisé, dossier 2026-11-06-matin)
+- 2026-12-22 carrousel 12:15 — Les victoires que personne ne voit (réutilisé, dossier 2026-11-08-matin)
+
 ## Prêts mais non publiés (à réutiliser en priorité, puis retirer de la liste une fois programmés)
-- Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-04-matin (relation qui vide), 2026-11-05-matin (pêcheur), 2026-11-06-matin (avec le temps), 2026-11-07-matin (l'eau), 2026-11-08-matin (victoires invisibles)
+- Carrousels (si l'offre change) : 2026-11-02-matin (tigre), 2026-11-03-matin (bocal), 2026-11-05-matin (pêcheur), 2026-11-07-matin (l'eau)
 
 ## Citations déjà écrites (série « Se relever », ne pas réutiliser)
 - 2026-11-29 : Tu n'as pas raté ta vie. Tu as raté une étape. / Ton échec est un événement, pas ton identité. / Quelqu'un qui part ne repart pas avec ta valeur. / Ceux qui te jugent ne vivent pas tes nuits blanches. / Tu recommences à zéro ? Non. Tu recommences avec de l'expérience. / Arrête de relire le chapitre où on t'a fait du mal. / Tu n'as pas besoin d'applaudissements pour avoir le droit de continuer. / Pleurer un soir n'efface pas le courage de toutes tes journées. / Un licenciement ferme une porte. Il ne ferme pas ton talent. / Tu n'es pas en retard. Tu avances sur ton chemin, pas sur le leur.
