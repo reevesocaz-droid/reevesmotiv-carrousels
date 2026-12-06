@@ -94,6 +94,8 @@ Novembre déjà à 20/20 : pas de reel le lundi 30 nov.
 Créneau du dimanche 13 déc. : rempli à la main le 30 nov.
 - 2026-12-13 reel 19:15 — La carotte, l'œuf et le café (visuel Canva « Reel Instagram – La carotte, l'œuf et le café », pas de dossier) — musique : Walk – LAVLO
 
+Routine du 6 déc. : les 4 créneaux (7, 9, 11, 13 déc.) étaient déjà occupés, aucun reel ajouté. Décembre : 12/20 au 6 déc.
+
 ## Semaine du 14 au 20 décembre 2026 (reels faits à la main le 30 nov., d'après le top 3 de novembre : fables connues + retournement + question)
 - 2026-12-14 reel 19:15 — L'huître et la perle (dossier 2026-12-14-reel, couverture : sous-l-eau-lumiere.jpg) — musique : Summer's Autumn – Brian Withycombe
 - 2026-12-16 reel 19:15 — Le cadeau refusé (insultes) (dossier 2026-12-16-reel, couverture : meditation-coucher-soleil.jpg) — musique : Glass Piano – Ella Joy Meir
@@ -109,3 +111,4 @@ Créneaux restants de la semaine : vendredi 18 et dimanche 20 déc.
 
 ## Citations déjà écrites (série « Se relever », ne pas réutiliser)
 - 2026-11-29 : Tu n'as pas raté ta vie. Tu as raté une étape. / Ton échec est un événement, pas ton identité. / Quelqu'un qui part ne repart pas avec ta valeur. / Ceux qui te jugent ne vivent pas tes nuits blanches. / Tu recommences à zéro ? Non. Tu recommences avec de l'expérience. / Arrête de relire le chapitre où on t'a fait du mal. / Tu n'as pas besoin d'applaudissements pour avoir le droit de continuer. / Pleurer un soir n'efface pas le courage de toutes tes journées. / Un licenciement ferme une porte. Il ne ferme pas ton talent. / Tu n'es pas en retard. Tu avances sur ton chemin, pas sur le leur.
+- 2026-12-06 : Ce qui t'a cassé ne décide pas de la forme que tu prendras. / Tu as le droit d'aller mal sans avoir à te justifier. / Un « non » de quelqu'un n'est pas un verdict sur toute ta vie. / Reconstruis-toi en petit : un lit fait, un repas pris, une marche. / Leur avis tient en une phrase. Ton histoire en compte des milliers.
