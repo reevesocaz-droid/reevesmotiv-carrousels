@@ -99,8 +99,8 @@ Routine du 6 déc. : les 4 créneaux (7, 9, 11, 13 déc.) étaient déjà occup�
 ## Semaine du 14 au 20 décembre 2026 (reels faits à la main le 30 nov., d'après le top 3 de novembre : fables connues + retournement + question)
 - 2026-12-14 reel 19:15 — L'huître et la perle (dossier 2026-12-14-reel, couverture : sous-l-eau-lumiere.jpg) — musique : Summer's Autumn – Brian Withycombe
 - 2026-12-16 reel 19:15 — Le cadeau refusé (insultes) (dossier 2026-12-16-reel, couverture : meditation-coucher-soleil.jpg) — musique : Glass Piano – Ella Joy Meir
-- 2026-12-18 reel 19:15 — Tout le monde avance sauf toi ? 5 choses à te rappeler quand tu te compares (série « Se relever », dossier 2026-12-18-reel, couverture illustrée : illus-comparaison-telephone-aube.jpg) — musique : voir ci-dessous
-- 2026-12-20 reel 19:15 — Si les fêtes te pèsent cette année : 5 choses à garder en tête (série « Se relever », dossier 2026-12-20-reel, couverture illustrée : illus-fetes-fenetre-bougie.jpg) — musique : voir ci-dessous
+- 2026-12-18 reel 19:15 — Tout le monde avance sauf toi ? 5 choses à te rappeler quand tu te compares (série « Se relever », dossier 2026-12-18-reel, couverture illustrée : illus-comparaison-telephone-aube.jpg) — musique : Pensive Dream – Scott Dugdale
+- 2026-12-20 reel 19:15 — Si les fêtes te pèsent cette année : 5 choses à garder en tête (série « Se relever », dossier 2026-12-20-reel, couverture illustrée : illus-fetes-fenetre-bougie.jpg) — musique : New Beginnings – Keith Thomas
 Routine du 13 déc. : décembre à 14/20 après ces 2 reels (6 restants pour les 6 créneaux du 21 au 30 déc.). Stats 30 j : série « Se relever » ~90 de portée en moyenne (regard des autres 146) contre ~32 pour les paraboles.
 
 ## Carrousels de décembre 2026 (demandés par Rivlain le 30 nov. : 3 carrousels en décembre, à 12:15, en plus des reels — décembre plein à 20/20 avec les reels de la routine)
