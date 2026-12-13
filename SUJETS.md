@@ -99,7 +99,9 @@ Routine du 6 déc. : les 4 créneaux (7, 9, 11, 13 déc.) étaient déjà occup�
 ## Semaine du 14 au 20 décembre 2026 (reels faits à la main le 30 nov., d'après le top 3 de novembre : fables connues + retournement + question)
 - 2026-12-14 reel 19:15 — L'huître et la perle (dossier 2026-12-14-reel, couverture : sous-l-eau-lumiere.jpg) — musique : Summer's Autumn – Brian Withycombe
 - 2026-12-16 reel 19:15 — Le cadeau refusé (insultes) (dossier 2026-12-16-reel, couverture : meditation-coucher-soleil.jpg) — musique : Glass Piano – Ella Joy Meir
-Créneaux restants de la semaine : vendredi 18 et dimanche 20 déc.
+- 2026-12-18 reel 19:15 — Tout le monde avance sauf toi ? 5 choses à te rappeler quand tu te compares (série « Se relever », dossier 2026-12-18-reel, couverture illustrée : illus-comparaison-telephone-aube.jpg) — musique : voir ci-dessous
+- 2026-12-20 reel 19:15 — Si les fêtes te pèsent cette année : 5 choses à garder en tête (série « Se relever », dossier 2026-12-20-reel, couverture illustrée : illus-fetes-fenetre-bougie.jpg) — musique : voir ci-dessous
+Routine du 13 déc. : décembre à 14/20 après ces 2 reels (6 restants pour les 6 créneaux du 21 au 30 déc.). Stats 30 j : série « Se relever » ~90 de portée en moyenne (regard des autres 146) contre ~32 pour les paraboles.
 
 ## Carrousels de décembre 2026 (demandés par Rivlain le 30 nov. : 3 carrousels en décembre, à 12:15, en plus des reels — décembre plein à 20/20 avec les reels de la routine)
 - 2026-12-10 carrousel 12:15 — 6 signes qu'une relation te vide (réutilisé, dossier 2026-11-04-matin)
@@ -112,3 +114,4 @@ Créneaux restants de la semaine : vendredi 18 et dimanche 20 déc.
 ## Citations déjà écrites (série « Se relever », ne pas réutiliser)
 - 2026-11-29 : Tu n'as pas raté ta vie. Tu as raté une étape. / Ton échec est un événement, pas ton identité. / Quelqu'un qui part ne repart pas avec ta valeur. / Ceux qui te jugent ne vivent pas tes nuits blanches. / Tu recommences à zéro ? Non. Tu recommences avec de l'expérience. / Arrête de relire le chapitre où on t'a fait du mal. / Tu n'as pas besoin d'applaudissements pour avoir le droit de continuer. / Pleurer un soir n'efface pas le courage de toutes tes journées. / Un licenciement ferme une porte. Il ne ferme pas ton talent. / Tu n'es pas en retard. Tu avances sur ton chemin, pas sur le leur.
 - 2026-12-06 : Ce qui t'a cassé ne décide pas de la forme que tu prendras. / Tu as le droit d'aller mal sans avoir à te justifier. / Un « non » de quelqu'un n'est pas un verdict sur toute ta vie. / Reconstruis-toi en petit : un lit fait, un repas pris, une marche. / Leur avis tient en une phrase. Ton histoire en compte des milliers.
+- 2026-12-13 : Ce qui t'a fait tomber ne connaît pas encore la suite de ton histoire. / Tu peux avoir le cœur en morceaux et avancer quand même. / Leur réussite n'enlève rien à la tienne. Il y a de la place pour deux. / Tu n'as pas à guérir vite. Tu as juste à ne pas t'abandonner. / Un jour, tu raconteras cette période comme celle où tu t'es choisi.

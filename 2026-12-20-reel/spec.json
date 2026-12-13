@@ -1,0 +1,77 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/homme-ciel-etoile.jpg",
+   "pos": "haut",
+   "kicker": "Les fêtes",
+   "text": "Si cette fin d'année te pèse, ce reel est pour toi.",
+   "size": 80
+  },
+  {
+   "c1": "#1f1520",
+   "c2": "#080408",
+   "glow": [
+    0.2,
+    0.15,
+    "#d6806a"
+   ],
+   "kicker": "1. Les lumières",
+   "text": "Les guirlandes partout ne t'obligent pas à aller bien.",
+   "size": 82
+  },
+  {
+   "c1": "#1a1626",
+   "c2": "#06050a",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Les questions",
+   "text": "« Et le boulot ? Et tes amours ? » Tu ne dois de réponse à personne.",
+   "size": 76
+  },
+  {
+   "photo": "photos/montagne-reflet-lac.jpg",
+   "pos": "haut",
+   "kicker": "3. L'absence",
+   "text": "Si une absence te fait mal, c'est que tu as su aimer.",
+   "size": 80
+  },
+  {
+   "c1": "#1f1520",
+   "c2": "#080408",
+   "glow": [
+    0.5,
+    0.1,
+    "#d6806a"
+   ],
+   "kicker": "4. Ton rythme",
+   "text": "Partir plus tôt, dire non, rester chez toi : c'est permis.",
+   "size": 80
+  },
+  {
+   "c1": "#1a1626",
+   "c2": "#06050a",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. Un message",
+   "text": "Écris à quelqu'un ce soir. Il se sent peut-être seul, lui aussi.",
+   "size": 78
+  },
+  {
+   "photo": "photos/sommet-enneige-rose.jpg",
+   "pos": "bas",
+   "kicker": "Retiens ça",
+   "text": "Une année difficile ne fait pas de toi quelqu'un de raté.",
+   "size": 80,
+   "cta": "Envoie-le à quelqu'un qui passe les fêtes seul"
+  }
+ ]
+}

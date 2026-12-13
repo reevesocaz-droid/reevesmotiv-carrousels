@@ -43,6 +43,8 @@ là où la photo est la plus vide ; `dim` (0.72 par défaut) assombrit la photo 
 
 | illus-echec-pro-pousse.jpg | **Illustration** 9:16 : homme licencié sur des marches, carton, touche une pousse | échec pro, rebondir, recommencer | couverture make_cover.py, texte à 0.63 |
 | illus-rupture-telephone-nuit.jpg | **Illustration** 9:16 : jeune femme au sol la nuit, téléphone, aube derrière la vitre | rupture, manque, solitude, espoir | couverture make_cover.py, texte à 0.64 |
+| illus-comparaison-telephone-aube.jpg | **Illustration** 9:16 : jeune femme assise sur son lit, visage éclairé par le téléphone, lever de soleil à la fenêtre | comparaison, réseaux sociaux, doute, espoir | couverture make_cover.py, texte à 0.63 (utilisée le 18 déc.) |
+| illus-fetes-fenetre-bougie.jpg | **Illustration** 9:16 : homme seul à la fenêtre, tasse, neige, sapin illuminé, bougie | solitude des fêtes, fin d'année, douceur | couverture make_cover.py, texte à 0.62 (utilisée le 20 déc.) |
 
 Les fichiers `illus-*` sont des illustrations générées (vidIQ) pour les couvertures plein écran : une illustration = une seule couverture, ne pas la réutiliser en couverture.
 

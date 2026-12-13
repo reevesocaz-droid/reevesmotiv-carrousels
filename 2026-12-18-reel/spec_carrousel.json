@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": false,
+ "slides": [
+  {
+   "photo": "photos/plante-pot-lumiere.jpg",
+   "pos": "haut",
+   "kicker": "La comparaison",
+   "text": "Si tu as l'impression que tout le monde avance sauf toi, lis ça.",
+   "size": 76
+  },
+  {
+   "c1": "#10232a",
+   "c2": "#04090c",
+   "glow": [
+    0.2,
+    0.15,
+    "#5fb3b3"
+   ],
+   "kicker": "1. Ce que tu regardes",
+   "text": "Tu compares ton mardi difficile au meilleur moment de leur année.",
+   "size": 78
+  },
+  {
+   "c1": "#13282f",
+   "c2": "#050a0d",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Leur calendrier",
+   "text": "Leur rythme n'est pas une règle. C'est juste leur vie, pas la tienne.",
+   "size": 78
+  },
+  {
+   "photo": "photos/sous-l-eau-lumiere.jpg",
+   "pos": "bas",
+   "kicker": "3. Ce qu'on ne poste pas",
+   "text": "Personne ne publie ses doutes, ses dettes ou ses nuits blanches.",
+   "size": 78
+  },
+  {
+   "c1": "#10232a",
+   "c2": "#04090c",
+   "glow": [
+    0.5,
+    0.1,
+    "#5fb3b3"
+   ],
+   "kicker": "4. Le bon repère",
+   "text": "Compare-toi à la personne que tu étais il y a un an. Seulement elle.",
+   "size": 76
+  },
+  {
+   "c1": "#13282f",
+   "c2": "#050a0d",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. Ton téléphone",
+   "text": "Si une appli te fait te sentir nul chaque soir, tu as le droit de la fermer.",
+   "size": 72
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Ta vie n'est pas une course. Personne ne t'attend à l'arrivée.",
+   "size": 80,
+   "cta": "Enregistre-le pour le prochain soir de doute"
+  }
+ ]
+}
