@@ -1,0 +1,82 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/sommet-enneige-rose.jpg",
+   "pos": "bas",
+   "kicker": "Une fable d'hiver",
+   "text": "Par un hiver glacial, des porcs-épics se serrent les uns contre les autres.",
+   "size": 76
+  },
+  {
+   "c1": "#10222c",
+   "c2": "#04090c",
+   "glow": [
+    0.2,
+    0.15,
+    "#8cc4dc"
+   ],
+   "kicker": "Le problème",
+   "text": "Plus ils se rapprochent, plus leurs piquants les blessent.",
+   "size": 82
+  },
+  {
+   "c1": "#13262f",
+   "c2": "#050a0d",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Alors",
+   "text": "Ils s'éloignent. Mais seuls dans le froid, ils commencent à geler.",
+   "size": 78
+  },
+  {
+   "c1": "#10222c",
+   "c2": "#04090c",
+   "glow": [
+    0.8,
+    0.2,
+    "#8cc4dc"
+   ],
+   "kicker": "Encore et encore",
+   "text": "Ils se rapprochent, se piquent, s'écartent, ont froid à nouveau.",
+   "size": 78
+  },
+  {
+   "c1": "#10222c",
+   "c2": "#04090c",
+   "glow": [
+    0.5,
+    0.1,
+    "#8cc4dc"
+   ],
+   "kicker": "La solution",
+   "text": "Ils trouvent la bonne distance : assez près pour la chaleur, assez loin des piquants.",
+   "size": 72
+  },
+  {
+   "c1": "#13262f",
+   "c2": "#050a0d",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "La leçon",
+   "text": "Aimer les siens, ce n'est pas tout supporter. C'est trouver la bonne distance.",
+   "size": 74
+  },
+  {
+   "photo": "photos/homme-ciel-etoile.jpg",
+   "pos": "haut",
+   "kicker": "Retiens ça",
+   "text": "On a tous des piquants. L'amour, c'est apprendre où se placer.",
+   "size": 80,
+   "cta": "Envoie-le à quelqu'un avec qui tu passes Noël"
+  }
+ ]
+}

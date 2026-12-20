@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": false,
+ "slides": [
+  {
+   "photo": "photos/cycliste-route-falaise.jpg",
+   "pos": "haut",
+   "kicker": "Recommencer",
+   "text": "Tu repars de zéro et tu as peur de ce qu'on va dire ? Lis ça.",
+   "size": 76
+  },
+  {
+   "c1": "#141c2e",
+   "c2": "#05070d",
+   "glow": [
+    0.2,
+    0.15,
+    "#6f8fd6"
+   ],
+   "kicker": "1. Les questions à table",
+   "text": "Tu n'as pas à te justifier à chaque repas. « J'y travaille » suffit.",
+   "size": 76
+  },
+  {
+   "c1": "#1a1f30",
+   "c2": "#06070c",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Ceux qui commentent",
+   "text": "Ceux qui jugent ton parcours ont rarement osé changer le leur.",
+   "size": 78
+  },
+  {
+   "photo": "photos/baleine-remonte-surface.jpg",
+   "pos": "bas",
+   "kicker": "3. Changer de route",
+   "text": "Changer de chemin n'est pas un échec. C'est une décision.",
+   "size": 80
+  },
+  {
+   "c1": "#141c2e",
+   "c2": "#05070d",
+   "glow": [
+    0.5,
+    0.1,
+    "#6f8fd6"
+   ],
+   "kicker": "4. Tes preuves",
+   "text": "Note chaque soir un petit pas. C'est à toi de voir tes progrès, pas à eux.",
+   "size": 72
+  },
+  {
+   "c1": "#1a1f30",
+   "c2": "#06070c",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. Ton entourage",
+   "text": "Garde ceux qui te demandent comment tu vas, pas où tu en es.",
+   "size": 78
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Tu ne recommences pas pour eux. Tu recommences pour toi.",
+   "size": 80,
+   "cta": "Envoie-le à quelqu'un qui repart de zéro"
+  }
+ ]
+}

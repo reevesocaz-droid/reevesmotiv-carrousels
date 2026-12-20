@@ -1,0 +1,84 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": false,
+ "slides": [
+  {
+   "photo": "photos/femme-sommet-bras-ouverts.jpg",
+   "pos": "bas",
+   "kicker": "Fin d'année",
+   "text": "Si cette année n'a pas été celle que tu espérais, lis ça avant le 31.",
+   "size": 76
+  },
+  {
+   "c1": "#24142a",
+   "c2": "#09050b",
+   "glow": [
+    0.2,
+    0.15,
+    "#c08ad6"
+   ],
+   "kicker": "1. Ton bilan",
+   "text": "Ne liste pas seulement ce qui a raté. Écris aussi ce que tu as tenu.",
+   "size": 76
+  },
+  {
+   "c1": "#2a1726",
+   "c2": "#0b060a",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Tu es encore là",
+   "text": "Tu as traversé des jours que tu croyais impossibles. Ça compte.",
+   "size": 78
+  },
+  {
+   "photo": "photos/montagne-ciel-rose.jpg",
+   "pos": "haut",
+   "kicker": "3. Une seule résolution",
+   "text": "Oublie la liste de dix. Choisis une seule chose à changer en janvier.",
+   "size": 76
+  },
+  {
+   "c1": "#24142a",
+   "c2": "#09050b",
+   "glow": [
+    0.5,
+    0.1,
+    "#c08ad6"
+   ],
+   "kicker": "4. Ce que tu laisses",
+   "text": "Tu as le droit de ne pas emmener tout le monde dans l'année suivante.",
+   "size": 76
+  },
+  {
+   "c1": "#2a1726",
+   "c2": "#0b060a",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. Le 1er janvier",
+   "text": "Ce n'est pas une ligne d'arrivée. Tu peux aussi recommencer un mardi de mars.",
+   "size": 74
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Cette année t'a peut-être abîmé. Elle ne t'a pas arrêté.",
+   "size": 80,
+   "cta": "Enregistre-le pour le soir du 31"
+  }
+ ]
+}
