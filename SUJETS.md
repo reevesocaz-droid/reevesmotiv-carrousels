@@ -104,10 +104,10 @@ Routine du 6 déc. : les 4 créneaux (7, 9, 11, 13 déc.) étaient déjà occup�
 Routine du 13 déc. : décembre à 14/20 après ces 2 reels (6 restants pour les 6 créneaux du 21 au 30 déc.). Stats 30 j : série « Se relever » ~90 de portée en moyenne (regard des autres 146) contre ~32 pour les paraboles.
 
 ## Semaine du 21 au 27 décembre 2026 (4 reels à 19:15 — 2 paraboles + 2 « Se relever » ; décembre à 18/20 après ces reels)
-- 2026-12-21 reel 19:15 — Le cerf et ses bois (dossier 2026-12-21-reel, couverture : vallee-montagnes-foret.jpg)
-- 2026-12-23 reel 19:15 — Tu repars de zéro et tu as peur de leur regard ? 5 choses à te rappeler (série « Se relever », dossier 2026-12-23-reel, couverture illustrée : illus-recommencer-gare-aube.jpg)
-- 2026-12-25 reel 19:15 — Les porcs-épics en hiver (la bonne distance) (dossier 2026-12-25-reel, couverture : sommet-enneige-rose.jpg)
-- 2026-12-27 reel 19:15 — Si cette année n'a pas été celle que tu espérais : 5 choses à lire avant le 31 (série « Se relever », dossier 2026-12-27-reel, couverture illustrée : illus-fin-annee-toit-feux.jpg)
+- 2026-12-21 reel 19:15 — Le cerf et ses bois (dossier 2026-12-21-reel, couverture : vallee-montagnes-foret.jpg) — musique : Understory – Ross Lara
+- 2026-12-23 reel 19:15 — Tu repars de zéro et tu as peur de leur regard ? 5 choses à te rappeler (série « Se relever », dossier 2026-12-23-reel, couverture illustrée : illus-recommencer-gare-aube.jpg) — musique : Momentum Rising – Auralux
+- 2026-12-25 reel 19:15 — Les porcs-épics en hiver (la bonne distance) (dossier 2026-12-25-reel, couverture : sommet-enneige-rose.jpg) — musique : Piano In Bloom – Ella Joy Meir
+- 2026-12-27 reel 19:15 — Si cette année n'a pas été celle que tu espérais : 5 choses à lire avant le 31 (série « Se relever », dossier 2026-12-27-reel, couverture illustrée : illus-fin-annee-toit-feux.jpg) — musique : We Fly High – Giulio Cercato
 Routine du 20 déc. : stats 30 j (portée) : série « Se relever » ~81 en moyenne (regard des autres 149, échec pro 64, rupture 63, comparaison 48) contre ~38 pour les paraboles de décembre (cadeau refusé 49, carotte 48, chameau 47). Il reste 2 publications en décembre (28 et 30 déc.).
 
 ## Carrousels de décembre 2026 (demandés par Rivlain le 30 nov. : 3 carrousels en décembre, à 12:15, en plus des reels — décembre plein à 20/20 avec les reels de la routine)
