@@ -94,7 +94,8 @@ Public visé : 20-40 ans qui ont perdu confiance après une rupture, un échec (
   les 2 autres restent des paraboles/fables (le format qui marche le mieux). Pas deux fois le même angle d'affilée.
 - Format : liste de 5 points façon carrousel (« 1. … » en kicker), 7 slides, accroche forte en slide 1 (« je » autorisé pour une
   réflexion générale, jamais un fait précis de la vie de Rivlain), puis tutoiement, mots simples, situations concrètes.
-  Dernière slide = phrase à retenir + appel à **enregistrer** ou **envoyer à quelqu'un** (`cta`), pas seulement s'abonner.
+  Dernière slide = phrase à retenir + appel à s'abonner avec rendez-vous (voir section « Donner une raison de s'abonner ») ;
+  l'appel à **enregistrer** ou **envoyer à quelqu'un** passe dans la légende.
 - Interdits en plus : clichés (« crois en toi », « tout arrive pour une raison »), citations de personnes célèbres.
 - Légende de la série : courte, question au lecteur, **5 hashtags** ciblés (ex. #rupture #echec #regarddesautres #confianceensoi #resilience).
 - Garder aussi une version carrousel : `spec_carrousel.json` (même contenu, `"reel": false`) rendu dans `<dossier>/carrousel/`.
@@ -108,6 +109,28 @@ Public visé : 20-40 ans qui ont perdu confiance après une rupture, un échec (
 2. Télécharger l'image dans `photos/illus-<theme>.jpg` (curl sur l'imageUrl) et l'ajouter à `photos/INDEX.md`.
 3. Après make_carousel : `python3 outils/make_cover.py <dossier> photos/illus-<theme>.jpg "<ACCROCHE>" "<sous-titre>" <y_debut>`
    (accroche ≤ 12 mots, y_debut ≈ 0.62–0.66, juste sous le sujet), regarder slide_01.png (visage et objet clé visibles), puis make_reel.
+
+## Donner une raison de s'abonner (demande de Rivlain, 24 déc. 2026 — à appliquer à tous les reels à partir du 28 déc.)
+Constat (stats oct.–déc.) : les reels touchent 40 à 150 personnes mais le compte stagne à 12 abonnés. Il faut transformer les vues en abonnés.
+- **Dernière slide de chaque reel** (paraboles ET série) : garder la phrase à retenir, puis ajouter
+  `"sub": "Une nouvelle histoire chaque lundi, mercredi, vendredi et dimanche à 19 h."`
+  et `"cta": "Abonne-toi pour ne pas rater la prochaine"` (testé : tient dans le bouton, ne cache pas le visage de Rivlain).
+  Si le rythme de publication change, mettre à jour les jours dans le `sub`.
+- **Légende** : dernière phrase avant les hashtags = rendez-vous concret, par ex. « Prochaine histoire mercredi à 19 h. Abonne-toi pour ne pas la rater. »
+  (en plus de la question au lecteur et, pour la série, de l'appel à enregistrer ou envoyer).
+
+## Ce qui marche chez les comptes du même créneau (veille vidIQ du 24 déc. 2026)
+Reels francophones de développement personnel qui ont fait 30 à 270 fois la médiane de leur créateur (sept.–déc. 2026) :
+- **Accroche = un moment précis et intime, pas une idée générale.** Ex. « on n'en parle pas assez de ce premier sapin que tu fais seule
+  après une séparation » (@elsa_den, 68 K vues), « je suis allé boire un verre avec le moi d'avant » (@reset.libre, 177 K vues).
+  → Slide 1 de la série : une scène concrète que le public a vécue (un lieu, un objet, un moment de la journée), formulée comme
+  « Personne ne parle de… », « Ce moment où… », « Le soir où… ». « Je » autorisé pour une réflexion générale, jamais un fait inventé de la vie de Rivlain.
+- **Accroche des paraboles = le mystère avant la morale.** Ex. « Il s'est appuyé sur 3 choses… aucune n'a tenu. Sauf une. » (@activ.action, 250 K vues).
+  → Slide 1 : annoncer le retournement sans le donner (« Il pouvait arracher la corde. Il ne l'a jamais fait. »), plutôt que poser le décor.
+- **Texte à l'écran + piano mélancolique, image calme** : c'est le format le plus proche du nôtre et il marche ; garder les musiques piano/émotion.
+- **Listes numérotées sur la rupture** (@une.rupture.amoureuse, 170 K vues) : notre format série est le bon ; finir par une question précise.
+- Pistes qui demandent Rivlain (ne pas faire sans son accord) : voix off ou face caméra (la plupart des gros succès ont une voix humaine),
+  témoignage vécu, mot-clé en commentaire pour recevoir un message privé.
 
 ## Story pour chaque publication (demande de Rivlain)
 Chaque carrousel et chaque reel est annoncé par une story, **15 minutes après** la publication (12:30 et 19:30).
