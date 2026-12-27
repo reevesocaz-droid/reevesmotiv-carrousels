@@ -111,6 +111,13 @@ Routine du 13 déc. : décembre à 14/20 après ces 2 reels (6 restants pour les
 24 déc. (demande de Rivlain) : reels du 25 et 27 refaits avec le nouvel appel à l'abonnement (« Une nouvelle histoire chaque lundi, mercredi, vendredi et dimanche à 19 h. » + « Abonne-toi pour ne pas rater la prochaine ») et remplacés dans Metricool.
 Routine du 20 déc. : stats 30 j (portée) : série « Se relever » ~81 en moyenne (regard des autres 149, échec pro 64, rupture 63, comparaison 48) contre ~38 pour les paraboles de décembre (cadeau refusé 49, carotte 48, chameau 47). Il reste 2 publications en décembre (28 et 30 déc.).
 
+## Semaine du 28 décembre 2026 au 3 janvier 2027 (4 reels à 19:15 — 2 paraboles + 2 « Se relever » ; décembre à 20/20, janvier à 2/20 après ces reels)
+- 2026-12-28 reel 19:15 — Le rocher sur la route (dossier 2026-12-28-reel, couverture : van-route-canyon.jpg) — musique : MUSIQUE_28
+- 2026-12-30 reel 19:15 — Quand tu dis « ça va » alors que rien ne va : 5 choses à te rappeler (série « Se relever », faire semblant d'aller bien, dossier 2026-12-30-reel, couverture illustrée : illus-faire-semblant-soiree.jpg) — musique : MUSIQUE_30
+- 2027-01-01 reel 19:15 — Les deux moines et la rivière (lâcher le passé) (dossier 2027-01-01-reel, couverture : montagne-reflet-lac.jpg) — musique : MUSIQUE_01
+- 2027-01-03 reel 19:15 — Ton premier janvier sans la personne que tu aimais : 5 choses à te rappeler (série « Se relever », rupture et nouvel an, dossier 2027-01-03-reel, couverture illustrée : illus-rupture-janvier-cuisine.jpg) — musique : MUSIQUE_03
+Routine du 27 déc. : stats 30 j (portée) : série « Se relever » ~77 en moyenne (regard des autres 149, fêtes 86, échec pro 64, rupture 63, recommencer 51, comparaison 49) contre ~40 pour les paraboles (cadeau refusé 50, carotte 48, chameau 47, jarre 44, cerf 42, miroirs 42 ; porcs-épics 8 après 2 jours).
+
 ## Carrousels de décembre 2026 (demandés par Rivlain le 30 nov. : 3 carrousels en décembre, à 12:15, en plus des reels — décembre plein à 20/20 avec les reels de la routine)
 - 2026-12-10 carrousel 12:15 — 6 signes qu'une relation te vide (réutilisé, dossier 2026-11-04-matin)
 - 2026-12-17 carrousel 12:15 — 6 choses que tu comprends avec le temps (réutilisé, dossier 2026-11-06-matin)
@@ -124,3 +131,4 @@ Routine du 20 déc. : stats 30 j (portée) : série « Se relever » ~81 en moye
 - 2026-12-06 : Ce qui t'a cassé ne décide pas de la forme que tu prendras. / Tu as le droit d'aller mal sans avoir à te justifier. / Un « non » de quelqu'un n'est pas un verdict sur toute ta vie. / Reconstruis-toi en petit : un lit fait, un repas pris, une marche. / Leur avis tient en une phrase. Ton histoire en compte des milliers.
 - 2026-12-13 : Ce qui t'a fait tomber ne connaît pas encore la suite de ton histoire. / Tu peux avoir le cœur en morceaux et avancer quand même. / Leur réussite n'enlève rien à la tienne. Il y a de la place pour deux. / Tu n'as pas à guérir vite. Tu as juste à ne pas t'abandonner. / Un jour, tu raconteras cette période comme celle où tu t'es choisi.
 - 2026-12-20 : Tu peux repartir de zéro sans avoir honte du chemin d'avant. / Leur avis loge dans ta tête gratuitement. Reprends-lui les clés. / Ton année n'a pas besoin d'être belle pour avoir compté. / Tu as le droit de te relever lentement. Ça reste se relever. / Garde les gens qui t'ont vu tomber sans détourner les yeux.
+- 2026-12-27 : Personne ne t'a vu te relever ce matin. C'était quand même une victoire. / Ta confiance n'est pas partie. Elle attend que tu tiennes une petite promesse. / Ce qu'ils ont dit de toi ce jour-là ne t'oblige à rien aujourd'hui. / Tu as le droit de recommencer sans annoncer à personne que tu recommences. / Ton cœur a été déçu, pas ton droit d'être aimé.

@@ -1,0 +1,85 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/van-route-canyon.jpg",
+   "pos": "bas",
+   "kicker": "Une vieille histoire",
+   "text": "Tous l'ont contourné. Un seul l'a déplacé. Ce qu'il a trouvé dessous a tout changé.",
+   "size": 74
+  },
+  {
+   "c1": "#1f1a10",
+   "c2": "#090704",
+   "glow": [
+    0.2,
+    0.15,
+    "#d9a35a"
+   ],
+   "kicker": "L'épreuve",
+   "text": "Un roi fait poser un énorme rocher au milieu de la route principale.",
+   "size": 78
+  },
+  {
+   "c1": "#231c12",
+   "c2": "#090704",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Les passants",
+   "text": "Des marchands, des soldats, des nobles. Tous râlent… et font le tour.",
+   "size": 78
+  },
+  {
+   "c1": "#1f1a10",
+   "c2": "#090704",
+   "glow": [
+    0.8,
+    0.2,
+    "#d9a35a"
+   ],
+   "kicker": "Personne ne bouge",
+   "text": "Ils accusent le roi de mal entretenir ses routes. Aucun ne touche la pierre.",
+   "size": 76
+  },
+  {
+   "photo": "photos/cycliste-route-falaise.jpg",
+   "pos": "haut",
+   "kicker": "Le paysan",
+   "text": "Il pose ses légumes, pousse, glisse, recommence. Le rocher finit par céder.",
+   "size": 76
+  },
+  {
+   "c1": "#231c12",
+   "c2": "#090704",
+   "glow": [
+    0.5,
+    0.1,
+    "#e8b04a"
+   ],
+   "kicker": "Dessous",
+   "text": "Une bourse d'or et un mot du roi : « Pour celui qui déplace l'obstacle. »",
+   "size": 74
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "L'obstacle sur ta route cache parfois ce que tu cherchais.",
+   "size": 80,
+   "cta": "Abonne-toi pour ne pas rater la prochaine",
+   "sub": "Une nouvelle histoire chaque lundi, mercredi, vendredi et dimanche à 19 h."
+  }
+ ]
+}

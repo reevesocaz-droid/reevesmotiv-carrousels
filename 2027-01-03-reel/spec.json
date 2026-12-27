@@ -1,0 +1,85 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/sommet-enneige-rose.jpg",
+   "pos": "bas",
+   "kicker": "Se relever",
+   "text": "Personne ne parle de ce premier janvier sans la personne que tu aimais.",
+   "size": 78
+  },
+  {
+   "c1": "#251418",
+   "c2": "#0b0507",
+   "glow": [
+    0.2,
+    0.15,
+    "#d68a9a"
+   ],
+   "kicker": "1. Le réflexe",
+   "text": "Ta main cherche encore son nom pour lui souhaiter la bonne année. C'est normal.",
+   "size": 76
+  },
+  {
+   "c1": "#2a1a14",
+   "c2": "#0b0705",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Son silence",
+   "text": "Son silence ne dit rien de ta valeur. Il parle seulement de son chemin.",
+   "size": 78
+  },
+  {
+   "c1": "#251418",
+   "c2": "#0b0507",
+   "glow": [
+    0.8,
+    0.2,
+    "#d68a9a"
+   ],
+   "kicker": "3. Pas de date limite",
+   "text": "Pas de délai pour aller mieux. Ni janvier, ni la Saint-Valentin, ni l'été.",
+   "size": 76
+  },
+  {
+   "photo": "photos/van-route-canyon.jpg",
+   "pos": "bas",
+   "kicker": "4. Tes premières fois",
+   "text": "Le premier ciné seul, le premier dimanche sans vos habitudes : chaque première fois compte.",
+   "size": 72
+  },
+  {
+   "c1": "#2a1a14",
+   "c2": "#0b0705",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. Ta façon d'aimer",
+   "text": "Elle n'était pas l'erreur. Tu l'emmèneras dans la suite de ta vie.",
+   "size": 78
+  },
+  {
+   "photo": "photos/rivlain-portrait-costume.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Commencer l'année sans l'autre, c'est aussi la commencer avec toi.",
+   "size": 80,
+   "cta": "Abonne-toi pour ne pas rater la prochaine",
+   "sub": "Une nouvelle histoire chaque lundi, mercredi, vendredi et dimanche à 19 h."
+  }
+ ]
+}

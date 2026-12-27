@@ -1,0 +1,78 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/montagne-reflet-lac.jpg",
+   "pos": "bas",
+   "kicker": "Une histoire zen",
+   "text": "Il l'a portée cinq minutes. Son ami, lui, l'a portée toute la journée.",
+   "size": 78
+  },
+  {
+   "c1": "#0f2226",
+   "c2": "#040a0b",
+   "glow": [
+    0.2,
+    0.15,
+    "#7cc4c8"
+   ],
+   "kicker": "Deux moines",
+   "text": "Deux moines rentrent au monastère. Une rivière en crue leur barre la route.",
+   "size": 76
+  },
+  {
+   "c1": "#122428",
+   "c2": "#040a0b",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "Au bord de l'eau",
+   "text": "Une jeune femme n'ose pas traverser. Leur règle leur interdit de toucher une femme.",
+   "size": 74
+  },
+  {
+   "c1": "#0f2226",
+   "c2": "#040a0b",
+   "glow": [
+    0.8,
+    0.2,
+    "#7cc4c8"
+   ],
+   "kicker": "Sans hésiter",
+   "text": "Le plus âgé la prend sur son dos, traverse, la dépose. Puis il repart.",
+   "size": 76
+  },
+  {
+   "c1": "#122428",
+   "c2": "#040a0b",
+   "glow": [
+    0.5,
+    0.1,
+    "#e8b04a"
+   ],
+   "kicker": "Le soir",
+   "text": "Le jeune moine explose : « Tu as brisé la règle ! Comment as-tu pu la porter ? »",
+   "size": 74
+  },
+  {
+   "photo": "photos/meditation-coucher-soleil.jpg",
+   "pos": "bas",
+   "kicker": "La réponse",
+   "text": "« Je l'ai posée au bord de la rivière. Toi, tu la portes encore. »",
+   "size": 78
+  },
+  {
+   "photo": "photos/plage-bras-ouverts-reflet.jpg",
+   "pos": "bas",
+   "kicker": "Pour 2027",
+   "text": "Laisse au bord de 2026 ce que tu portes encore depuis des mois.",
+   "size": 78,
+   "cta": "Abonne-toi pour ne pas rater la prochaine",
+   "sub": "Une nouvelle histoire chaque lundi, mercredi, vendredi et dimanche à 19 h."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "handle": "@reevesmotiv",
+ "accent": "#E8B04A",
+ "reel": true,
+ "slides": [
+  {
+   "photo": "photos/meditation-coucher-soleil.jpg",
+   "pos": "bas",
+   "kicker": "Se relever",
+   "text": "Ce moment où tu réponds « ça va » alors que rien ne va.",
+   "size": 80
+  },
+  {
+   "c1": "#141c2a",
+   "c2": "#05070b",
+   "glow": [
+    0.2,
+    0.15,
+    "#8aa8d6"
+   ],
+   "kicker": "1. Tu n'es pas faible",
+   "text": "Tenir debout devant les autres demande une énergie énorme. Et tu l'as.",
+   "size": 78
+  },
+  {
+   "c1": "#1a1626",
+   "c2": "#07060b",
+   "glow": [
+    0.8,
+    0.85,
+    "#e8b04a"
+   ],
+   "kicker": "2. Choisis une personne",
+   "text": "Pas tout le monde. Une seule personne à qui dire la vérité.",
+   "size": 80
+  },
+  {
+   "c1": "#141c2a",
+   "c2": "#05070b",
+   "glow": [
+    0.8,
+    0.2,
+    "#8aa8d6"
+   ],
+   "kicker": "3. Dis-le en petit",
+   "text": "« Pas terrible en ce moment. » Quelques mots suffisent pour ouvrir la porte.",
+   "size": 76
+  },
+  {
+   "photo": "photos/homme-ciel-etoile.jpg",
+   "pos": "haut",
+   "kicker": "4. Ton masque t'a aidé",
+   "text": "Il t'a permis de tenir. Pose-le là où tu te sens en sécurité.",
+   "size": 76
+  },
+  {
+   "c1": "#1a1626",
+   "c2": "#07060b",
+   "glow": [
+    0.25,
+    0.8,
+    "#e8b04a"
+   ],
+   "kicker": "5. Ils reviendront",
+   "text": "Les vrais « ça va » reviendront. Pas forcément ce soir. Mais ils reviendront.",
+   "size": 76
+  },
+  {
+   "photo": "photos/rivlain-dans-la-foule.jpg",
+   "focus": [
+    0.54,
+    0.5
+   ],
+   "pos": "bas",
+   "dim": 0.5,
+   "shade": 1.0,
+   "shade_start": 0.1,
+   "kicker": "Retiens ça",
+   "text": "Tu n'as pas à aller bien pour mériter qu'on prenne de tes nouvelles.",
+   "size": 78,
+   "cta": "Abonne-toi pour ne pas rater la prochaine",
+   "sub": "Une nouvelle histoire chaque lundi, mercredi, vendredi et dimanche à 19 h."
+  }
+ ]
+}

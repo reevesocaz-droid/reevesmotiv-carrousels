@@ -47,6 +47,8 @@ là où la photo est la plus vide ; `dim` (0.72 par défaut) assombrit la photo 
 | illus-fetes-fenetre-bougie.jpg | **Illustration** 9:16 : homme seul à la fenêtre, tasse, neige, sapin illuminé, bougie | solitude des fêtes, fin d'année, douceur | couverture make_cover.py, texte à 0.62 (utilisée le 20 déc.) |
 | illus-recommencer-gare-aube.jpg | **Illustration** 9:16 : jeune femme en manteau rouge avec une valise dans une gare à l'aube, des passants la regardent | recommencer, regard des autres, nouveau départ | couverture make_cover.py, texte à 0.63 (utilisée le 23 déc.) |
 | illus-fin-annee-toit-feux.jpg | **Illustration** 9:16 : homme en parka sur un toit, sourire, feux d'artifice sur la ville | fin d'année, année difficile, espoir | couverture make_cover.py, texte à 0.66 (utilisée le 27 déc.) |
+| illus-faire-semblant-soiree.jpg | **Illustration** 9:16 : jeune femme en robe noire, verre à la main, sourire forcé au milieu d'amis qui rient | faire semblant d'aller bien, solitude au milieu des autres | couverture make_cover.py, texte à 0.64 (utilisée le 30 déc.) |
+| illus-rupture-janvier-cuisine.jpg | **Illustration** 9:16 : homme seul à une table de cuisine, tasse, téléphone, chaise vide, lever de soleil sur des toits enneigés | rupture, nouvel an, absence, espoir | couverture make_cover.py, texte à 0.64 (utilisée le 3 janv.) |
 
 Les fichiers `illus-*` sont des illustrations générées (vidIQ) pour les couvertures plein écran : une illustration = une seule couverture, ne pas la réutiliser en couverture.
 
