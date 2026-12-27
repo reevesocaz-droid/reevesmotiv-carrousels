@@ -112,10 +112,10 @@ Routine du 13 déc. : décembre à 14/20 après ces 2 reels (6 restants pour les
 Routine du 20 déc. : stats 30 j (portée) : série « Se relever » ~81 en moyenne (regard des autres 149, échec pro 64, rupture 63, comparaison 48) contre ~38 pour les paraboles de décembre (cadeau refusé 49, carotte 48, chameau 47). Il reste 2 publications en décembre (28 et 30 déc.).
 
 ## Semaine du 28 décembre 2026 au 3 janvier 2027 (4 reels à 19:15 — 2 paraboles + 2 « Se relever » ; décembre à 20/20, janvier à 2/20 après ces reels)
-- 2026-12-28 reel 19:15 — Le rocher sur la route (dossier 2026-12-28-reel, couverture : van-route-canyon.jpg) — musique : MUSIQUE_28
-- 2026-12-30 reel 19:15 — Quand tu dis « ça va » alors que rien ne va : 5 choses à te rappeler (série « Se relever », faire semblant d'aller bien, dossier 2026-12-30-reel, couverture illustrée : illus-faire-semblant-soiree.jpg) — musique : MUSIQUE_30
-- 2027-01-01 reel 19:15 — Les deux moines et la rivière (lâcher le passé) (dossier 2027-01-01-reel, couverture : montagne-reflet-lac.jpg) — musique : MUSIQUE_01
-- 2027-01-03 reel 19:15 — Ton premier janvier sans la personne que tu aimais : 5 choses à te rappeler (série « Se relever », rupture et nouvel an, dossier 2027-01-03-reel, couverture illustrée : illus-rupture-janvier-cuisine.jpg) — musique : MUSIQUE_03
+- 2026-12-28 reel 19:15 — Le rocher sur la route (dossier 2026-12-28-reel, couverture : van-route-canyon.jpg) — musique : Breathtaker – Giulio Cercato
+- 2026-12-30 reel 19:15 — Quand tu dis « ça va » alors que rien ne va : 5 choses à te rappeler (série « Se relever », faire semblant d'aller bien, dossier 2026-12-30-reel, couverture illustrée : illus-faire-semblant-soiree.jpg) — musique : Endless Hope – Daria Novo
+- 2027-01-01 reel 19:15 — Les deux moines et la rivière (lâcher le passé) (dossier 2027-01-01-reel, couverture : montagne-reflet-lac.jpg) — musique : Primavera – Giulio Cercato
+- 2027-01-03 reel 19:15 — Ton premier janvier sans la personne que tu aimais : 5 choses à te rappeler (série « Se relever », rupture et nouvel an, dossier 2027-01-03-reel, couverture illustrée : illus-rupture-janvier-cuisine.jpg) — musique : Stardust (Instrumental) – Giulio Cercato
 Routine du 27 déc. : stats 30 j (portée) : série « Se relever » ~77 en moyenne (regard des autres 149, fêtes 86, échec pro 64, rupture 63, recommencer 51, comparaison 49) contre ~40 pour les paraboles (cadeau refusé 50, carotte 48, chameau 47, jarre 44, cerf 42, miroirs 42 ; porcs-épics 8 après 2 jours).
 
 ## Carrousels de décembre 2026 (demandés par Rivlain le 30 nov. : 3 carrousels en décembre, à 12:15, en plus des reels — décembre plein à 20/20 avec les reels de la routine)
